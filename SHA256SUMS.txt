@@ -1,4 +1,0 @@
-66b875bba48824e496fd8913f94c25be92410a370cc6968081c141ea6f666c36  ARC Raiders — CrossOver 26.3 — CrossOver Steam bottle — 0.2.0-alpha14.2.zip
-a438c5f24a9ec562b5dd033a22a5815ca53c62bb1dae0591adcf0b684cd14eb7  ARC Raiders — CrossOver Preview 2026.11.11 — NotProton Steam native — 0.2.0-alpha14.2.zip
-c01eb903b747a02c61d6b6444b189fa87cb03ca1a464e1c8a010e747ad14d398  ARC Raiders — CrossOver 26.3 — NotProton Steam native — 0.2.0-alpha14.2.zip
-c9d91c8f5c2b243d0fbe26e873c44a6d15833d2674c3548de2606b3b567f47db  ARC Raiders — CrossOver Preview 2026.11.11 — CrossOver Steam bottle — 0.2.0-alpha14.2.zip

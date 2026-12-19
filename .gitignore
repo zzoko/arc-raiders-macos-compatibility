@@ -2,3 +2,6 @@
 ._*
 *.tmp
 /previous/
+/*.app/
+/*.zip
+/SHA256SUMS.txt
