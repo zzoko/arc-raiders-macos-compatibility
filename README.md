@@ -1,7 +1,7 @@
 # ARC Raiders for macOS
 
 > [!NOTE]
-> **Installer 0.3.0-alpha1** · Last updated 19 December 2026
+> **Installer 0.3.0-alpha2** · Last updated 20 December 2026
 >
 > This is an unofficial, community-maintained compatibility patch. Updates to the game, macOS or CrossOver can break compatibility.
 
@@ -45,6 +45,10 @@ If graphics freezes keep recurring, quit the game and choose **Advanced → Clea
 
 <details>
 <summary><strong>Changelog</strong></summary>
+
+**0.3.0-alpha2**
+
+- Native Steam now hides the extra launcher and splash icons once the game window opens. To keep them visible, add `NOTPROTON_KEEP_LAUNCHER_TILES=1` before `%command%` in Steam launch options.
 
 **0.3.0-alpha1**
 
