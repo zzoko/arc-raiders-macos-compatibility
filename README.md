@@ -1,7 +1,7 @@
 # ARC Raiders for macOS
 
 > [!NOTE]
-> **Installer 0.3.0-alpha2** · Last updated 20 December 2026
+> **Installer 0.3.0-alpha3** · Last updated 26 December 2026
 >
 > This is an unofficial, community-maintained compatibility patch. Updates to the game, macOS or CrossOver can break compatibility.
 
@@ -10,8 +10,8 @@
 | Component | Supported setup |
 | --- | --- |
 | **Mac** | Apple Silicon · macOS 27.2, 27.2.1, 27.3 with matching Rosetta |
-| **CrossOver** | 26.3 or Preview 2026.12.11 |
-| **Steam** | ARC Raiders installed in a 64-bit CrossOver bottle or in native Steam with NotProton 1.3.1 |
+| **CrossOver** | 26.3 or Preview 2026.12.23 |
+| **Steam** | ARC Raiders installed in a 64-bit CrossOver bottle or in native Steam with NotProton 1.3.3 |
 
 ## Installation
 
@@ -31,7 +31,7 @@
 If macOS blocks the installer, check the ZIP against the SHA-256 checksum for your release. If you trust the download, choose **System Settings → Privacy & Security → Open Anyway**.
 
 - **CrossOver bottle** — Close all apps in the bottle before installing. Afterwards, open **ARC Raiders (Patched)** in that bottle.
-- **Native Steam** — Prepare the matching X86 / Rosetta runner in NotProton before installing. Restart Steam, open **ARC Raiders → Properties → Compatibility** and select the game’s tool for your CrossOver version.
+- **Native Steam** — Prepare the matching X86 / Rosetta runner in NotProton. Newer patch versions must pass the same file checks. Restart Steam, open **ARC Raiders → Properties → Compatibility** and select the game’s tool for your CrossOver version.
 
 ### Maintenance
 
@@ -45,6 +45,11 @@ If graphics freezes keep recurring, quit the game and choose **Advanced → Clea
 
 <details>
 <summary><strong>Changelog</strong></summary>
+
+**0.3.0-alpha3**
+
+- Updates CrossOver Preview to 2026.12.23 (27.0.0.41531). CrossOver 26.3 remains supported.
+- Updates native Steam support to NotProton 1.3.3. The installer flags newer 1.3.x versions and accepts them only if the launcher and runner files match.
 
 **0.3.0-alpha2**
 
