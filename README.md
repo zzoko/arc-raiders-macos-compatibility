@@ -1,7 +1,7 @@
 # ARC Raiders for macOS
 
 > [!NOTE]
-> **Installer 0.3.0-alpha3** · Last updated 26 December 2026
+> **Installer 0.3.0-alpha4** · Last updated 26 December 2026
 >
 > This is an unofficial, community-maintained compatibility patch. Updates to the game, macOS or CrossOver can break compatibility.
 
@@ -9,7 +9,7 @@
 
 | Component | Supported setup |
 | --- | --- |
-| **Mac** | Apple Silicon · macOS 27.2, 27.2.1, 27.3 with matching Rosetta |
+| **Mac** | Apple Silicon · macOS 27.2, 27.2.1, 27.3, 27.3.1 with matching Rosetta |
 | **CrossOver** | 26.3 or Preview 2026.12.23 |
 | **Steam** | ARC Raiders installed in a 64-bit CrossOver bottle or in native Steam with NotProton 1.3.3 |
 
@@ -45,6 +45,10 @@ If graphics freezes keep recurring, quit the game and choose **Advanced → Clea
 
 <details>
 <summary><strong>Changelog</strong></summary>
+
+**0.3.0-alpha4**
+
+- Adds macOS 27.3.1 support with the Wine performance optimization.
 
 **0.3.0-alpha3**
 
